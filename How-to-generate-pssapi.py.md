@@ -3,44 +3,45 @@
 * `make`
 * `python3.11`
 
+```bash
+git clone git@github.com:PSS-Tools-Development/pss-api-parser.git
+git clone git@github.com:PSS-Tools-Development/pssapi.py.git
+```
+
 # Generate code
 
 ```bash
-# get parser source code
-git clone git@github.com:PSS-Tools-Development/pss-api-parser.git
+cd pss-api-parser/
 
 # install dependencies
 make init
 
-# assuming pssapi.py repository is cloned next to pss-api-parser
+# generate code
 make pssapi
-
-# if you want to specify pssapi.py location
-make PSSAPI_DIRECTORY=../pssapi.py/src/pssapi/ pssapi
 ```
 
 # Format and check pssapi.py
 
-In pssapi.py repository:
-
 ```bash
+cd pssapi.py/
+
 make format
 make check
 ```
 
 # Test
 
-In pssapi.py repository:
-
 ```bash
+cd pssapi.py/
+
 make test
 ```
 
 # Build new release
 
-In pssapi.py repository:
-
 ```bash
+cd pssapi.py/
+
 # update version number
 ${EDITOR} pyproject.toml
 
