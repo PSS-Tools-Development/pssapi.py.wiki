@@ -38,8 +38,6 @@ make test
 
 # Build new release
 
-# Test
-
 In pssapi.py repository:
 
 ```bash
