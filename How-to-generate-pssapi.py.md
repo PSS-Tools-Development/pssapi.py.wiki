@@ -47,3 +47,5 @@ ${EDITOR} pyproject.toml
 # build the egg
 make build
 ```
+
+Release files are generated inside **dist/** directory.
